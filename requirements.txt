@@ -1,0 +1,12 @@
+
+streamlit
+geopandas
+rasterio
+scikit-learn
+scipy
+pandas
+numpy
+matplotlib
+plotly
+folium
+pillow
